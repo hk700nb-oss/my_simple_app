@@ -1,0 +1,5 @@
+{
+  "name": "SalaryStream - Real-time Income Tracker",
+  "description": "A high-precision real-time salary visualization tool that calculates your earnings down to the second, accounting for working hours and lunch breaks.",
+  "requestFramePermissions": []
+}
